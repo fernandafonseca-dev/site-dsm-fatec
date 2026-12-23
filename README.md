@@ -1,35 +1,63 @@
-# Portal Acadêmico DSM - FATEC Jacareí
+# 🎓 DSM FATEC Website
 
-Este projeto é uma aplicação web full-stack desenvolvida para o curso de **Desenvolvimento de Software Multiplataforma (DSM)**. O sistema consiste em uma interface institucional informativa e um módulo de autenticação de usuários.
+Website that presents the Multiplatform Software Development (DSM) degree program at FATEC Jacareí, with login and sign-up screens.
 
----
+🔗 **Live site:** [site-dsm-fatec.onrender.com](https://site-dsm-fatec.onrender.com/)
 
+<img src="https://skillicons.dev/icons?i=html,css,nodejs,express" height="40" alt="html, css, nodejs, express">
 
-## Funcionalidades
+## ✨ Features
 
-* Página Inicial (Landing Page): **Informações detalhadas sobre a grade curricular e objetivos do curso de DSM.**
-* Sistema de Autenticação:
-    * Tela de **Login** com validação de credenciais.
-    * Tela de **Cadastro** de novos usuários com confirmação de senha.
-* Navegação Dinâmica:
-    * Rotas integradas entre o front-end e o servidor back-end.
+- Home page about the degree program
+- Login and sign-up screens (interface only, not connected to a database)
+- Custom page for addresses that do not exist (404)
 
+## 🛠️ Technologies
 
----
+- **Front-end:** HTML5, CSS3
+- **Back-end:** Node.js, Express, dotenv
+- **Hosting:** Render
 
+## 🚀 How to run
 
-## Tecnologias Utilizadas
+You need [Node.js](https://nodejs.org/) 18 or later.
 
- * Front-end: **HTML5, CSS3** (Design responsivo e clean).
- * Back-end: **Node.js** (Servidor rodando na porta 3001).
-  * Gerenciamento de Versão: **Git & GitHub.**
-  * Hospedagem: **Render** (Web Service).
-     Acesse o projeto online: https://site-dsm-fatec.onrender.com/
+```bash
+git clone https://github.com/fernandafonseca-dev/site-dsm-fatec.git
+cd site-dsm-fatec
+npm install express dotenv
+```
 
+Create a `.env` file in the project folder:
 
----
+```env
+PORT=3001
+```
 
+Start the application and open `http://localhost:3001`:
 
-## Clone o repositório:
+```bash
+node server.js
+```
 
-  * **git clone:** https://github.com/fernandafonseca-dev/site-dsm-fatec.git
+## 🧭 Pages
+
+| Route | Page |
+|:--|:--|
+| `/` | Home |
+| `/login` | Login |
+| `/cadastro` | Sign-up |
+
+## 📁 Structure
+
+```text
+site-dsm-fatec/
+├── public/
+│   ├── assets/      # CSS and images
+│   └── pages/       # HTML pages
+└── server.js        # Express server
+```
+
+## 👩‍💻 Author
+
+**Fernanda Fonseca** · [GitHub](https://github.com/fernandafonseca-dev) · [LinkedIn](https://www.linkedin.com/in/fernanda-fonseca-37b9893b6/) · [Portfolio](https://fatec-jacarei-dsm-portfolio.github.io/ra2581392613004/)
