@@ -2,8 +2,6 @@
 
 Website that presents the Multiplatform Software Development (DSM) degree program at FATEC Jacareí, with login and sign-up screens.
 
-🔗 **Live site:** [site-dsm-fatec.onrender.com](https://site-dsm-fatec.onrender.com/)
-
 <img src="https://skillicons.dev/icons?i=html,css,nodejs,express" height="40" alt="html, css, nodejs, express">
 
 ## ✨ Features
