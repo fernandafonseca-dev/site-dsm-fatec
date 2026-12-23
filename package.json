@@ -1,0 +1,17 @@
+{
+  "name": "site-dsm-fatec",
+  "version": "1.0.0",
+  "description": "Website of the Multiplatform Software Development program at FATEC Jacareí",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "Fernanda Fonseca",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}

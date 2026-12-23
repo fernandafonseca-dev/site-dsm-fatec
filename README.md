@@ -11,6 +11,7 @@ Website that presents the Multiplatform Software Development (DSM) degree progra
 - Home page about the degree program
 - Login and sign-up screens (interface only, not connected to a database)
 - Custom page for addresses that do not exist (404)
+- Responsive layout for desktop and mobile
 
 ## 🛠️ Technologies
 
@@ -25,7 +26,7 @@ You need [Node.js](https://nodejs.org/) 18 or later.
 ```bash
 git clone https://github.com/fernandafonseca-dev/site-dsm-fatec.git
 cd site-dsm-fatec
-npm install express dotenv
+npm install
 ```
 
 Create a `.env` file in the project folder:
@@ -37,7 +38,7 @@ PORT=3001
 Start the application and open `http://localhost:3001`:
 
 ```bash
-node server.js
+npm start
 ```
 
 ## 🧭 Pages
