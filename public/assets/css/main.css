@@ -112,3 +112,44 @@ body {
     text-decoration: none;
     font-size: 700;
 }
+
+/* Telas menores que o card (820px) */
+@media (max-width: 54rem) {
+  .card {
+    width: 100%;
+    min-height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .card {
+    padding: 1.25rem;
+  }
+
+  .logos {
+    gap: 0.75rem;
+  }
+
+  .logo-dsm,
+  .logo-fatec,
+  .logo-cps {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 0;
+    height: auto;
+  }
+
+  .logo-dsm {
+    flex-grow: 2;
+  }
+
+  .course-text {
+    text-align: left;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+}
